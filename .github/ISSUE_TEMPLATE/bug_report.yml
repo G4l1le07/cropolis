@@ -53,4 +53,4 @@ body:
       description: |
         Drag `latest.log` (in the `logs` folder) or the crash report (in the `crash-reports` folder) into this box. If the file is too big, upload it to https://mclo.gs and paste the link.
     validations:
-      required: true
+      required: false
