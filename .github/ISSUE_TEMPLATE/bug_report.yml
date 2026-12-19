@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a problem with the Cropolis modpack
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please describe one bug per issue.
+  - type: input
+    id: pack-version
+    attributes:
+      label: Pack version
+      description: The version of Cropolis you have installed, as shown in your launcher.
+    validations:
+      required: true
+  - type: input
+    id: launcher
+    attributes:
+      label: Launcher
+      description: The launcher you use, and its version if you know it.
+      placeholder: Modrinth App, Prism Launcher, ...
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: Allocated RAM
+      description: How much memory the launcher gives to Minecraft.
+      placeholder: 8 GB
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: |
+        Drag `latest.log` (in the `logs` folder) or the crash report (in the `crash-reports` folder) into this box. If the file is too big, upload it to https://mclo.gs and paste the link.
+    validations:
+      required: true
